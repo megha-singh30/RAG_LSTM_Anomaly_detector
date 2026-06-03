@@ -6,7 +6,7 @@
 - Detects anomalies in quarterly financial metrics using an LSTM Autoencoder
 - Deployable as a Streamlit app (free on Streamlit Cloud)
 
-## Quickstart (15 minutes)
+## Basic steps to begin with (~15 minutes)
 
 ### 1. Install dependencies
 ```bash
